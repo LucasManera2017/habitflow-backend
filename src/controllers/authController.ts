@@ -3,6 +3,8 @@ import AuthService from "../services/authService";
 
 class AuthController {
   async register(req: Request, res: Response) {
+    console.log("REGISTER BODY:", req.body);
+
     try {
       const result = await AuthService.register(req.body);
       return res.status(201).json(result);
