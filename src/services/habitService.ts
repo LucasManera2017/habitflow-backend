@@ -1,4 +1,4 @@
-import Habit, { type IHabit } from "../models/habitModel.ts";
+import Habit, { type IHabit } from "../models/habitModel";
 import { Types } from "mongoose";
 
 export const habitService = {

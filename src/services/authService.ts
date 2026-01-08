@@ -1,6 +1,6 @@
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken"
-import User, { type IUser } from "../models/userModel.ts";
+import User, { type IUser } from "../models/userModel";
 
 interface AuthResponse {
   user: {

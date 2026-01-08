@@ -1,6 +1,6 @@
 import { Types } from "mongoose";
-import Log, { type ILog } from "../models/logModel.ts";
-import Habit, { type IHabit } from "../models/habitModel.ts";
+import Log, { type ILog } from "../models/logModel";
+import Habit, { type IHabit } from "../models/habitModel";
 
 const logServices = {
   markAsCompletedHabit: async (

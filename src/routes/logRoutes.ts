@@ -1,6 +1,6 @@
 import { Router } from "express";
-import logController from "../controllers/logController.ts";
-import { authMiddleware } from "../middlewares/authMiddleware.ts";
+import logController from "../controllers/logController";
+import { authMiddleware } from "../middlewares/authMiddleware";
 
 const route = Router()
 

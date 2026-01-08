@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const habitController_1 = require("../controllers/habitController");
+const authMiddleware_1 = require("../middlewares/authMiddleware");
+const route = (0, express_1.Router)();
+route.get('/habits', authMiddleware_1.authMiddleware, habitController_1.habitController.getAllHabits);
+route.get('/habits/:id', authMiddleware_1.authMiddleware, habitController_1.habitController.getHabitById);
+route.post('/habits', authMiddleware_1.authMiddleware, habitController_1.habitController.createHabit);
+route.put('/habits/:id', authMiddleware_1.authMiddleware, habitController_1.habitController.updateHabit);
+route.delete('/habits/:id', authMiddleware_1.authMiddleware, habitController_1.habitController.deleteHabit);
+exports.default = route;

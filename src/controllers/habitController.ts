@@ -1,5 +1,5 @@
 import type { Request, Response } from "express";
-import { habitService } from "../services/habitService.ts";
+import { habitService } from "../services/habitService";
 
 export const habitController = {
   createHabit: async (req: Request, res: Response) => {

@@ -1,5 +1,5 @@
 import type { Request, Response } from "express";
-import logServices from "../services/logService.ts";
+import logServices from "../services/logService";
 
 const logController = {
   markAsCompletedHabit: async (req: Request, res: Response) => {
